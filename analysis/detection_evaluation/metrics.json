@@ -1,0 +1,12 @@
+{
+  "Precision": 85.5907780979827,
+  "Recall": 55.774647887323944,
+  "F1": 67.53837407617965,
+  "True_Positives": 594,
+  "False_Positives": 100,
+  "False_Negatives": 471,
+  "Total_Detections": 694,
+  "Total_GT": 1065,
+  "Average_Distance": 0.32683206640710605,
+  "Matched_Rate": 55.774647887323944
+}
